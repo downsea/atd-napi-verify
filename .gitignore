@@ -12,3 +12,6 @@ oh_modules/
 # editor / os
 .idea/
 .DS_Store
+
+# rust build
+/native/target/

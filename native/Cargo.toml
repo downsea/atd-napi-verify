@@ -1,0 +1,25 @@
+[package]
+name = "atd-napi-demo"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Demo cdylib: hosts ATD tools in-process via atd-server-napi, exposed to ArkTS over NAPI"
+
+[lib]
+name = "atd_napi_demo"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# atd-server-napi used AS A LIBRARY (NapiServer / Builder); we define our own
+# #[napi] exports below, so we do NOT enable its `napi-shim` feature.
+atd-protocol    = { path = "../../atd-mvp/crates/atd-protocol" }
+atd-runtime     = { path = "../../atd-mvp/crates/atd-runtime" }
+atd-server-napi = { path = "../../atd-mvp/crates/atd-server-napi" }
+serde_json = "1"
+
+[target.'cfg(target_env = "ohos")'.dependencies]
+napi-ohos        = { version = "1", default-features = false, features = ["napi4", "tokio_rt"] }
+napi-derive-ohos = { version = "1" }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["rt", "macros"] }

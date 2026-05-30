@@ -7,8 +7,8 @@
   "license": "Apache-2.0",
   "dependencies": {
     // Prebuilt NAPI module type declarations; the .so itself is bundled from
-    // entry/libs/<abi>/libatd_server_napi.so.
-    "libatd_server_napi.so": "file:./src/main/cpp/types/libatd_server_napi"
+    // entry/libs/<abi>/libatd_napi_demo.so (built from ../native).
+    "libatd_napi_demo.so": "file:./src/main/cpp/types/libatd_napi_demo"
   },
   "devDependencies": {
     "@ohos/hypium": "1.0.21"

@@ -1,0 +1,6 @@
+{
+  "name": "libatd_napi_demo.so",
+  "types": "./Index.d.ts",
+  "version": "1.0.0",
+  "description": "Type declarations for the atd-napi-demo NAPI module (prebuilt .so in entry/libs/<abi>/)"
+}
