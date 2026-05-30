@@ -1,0 +1,7 @@
+{
+  "string": [
+    { "name": "app_name", "value": "ATD NAPI Demo" },
+    { "name": "module_desc", "value": "ATD on-device NAPI listener demo module" },
+    { "name": "ability_desc", "value": "ATD NAPI demo ability" }
+  ]
+}

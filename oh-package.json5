@@ -1,0 +1,6 @@
+{
+  "modelVersion": "5.0.0",
+  "description": "ATD on-device NAPI listener demo (HarmonyOS)",
+  "dependencies": {},
+  "devDependencies": {}
+}

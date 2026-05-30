@@ -1,0 +1,14 @@
+# build outputs
+/build/
+**/build/
+.hvigor/
+.cxx/
+# resolved deps (restored via `oh pkg deps-install`)
+oh_modules/
+**/oh_modules/
+# local signed/unsigned packages
+*.hap
+*.app
+# editor / os
+.idea/
+.DS_Store

@@ -1,0 +1,6 @@
+{
+  "name": "libatd_server_napi.so",
+  "types": "./Index.d.ts",
+  "version": "1.0.0",
+  "description": "Type declarations for the atd-server-napi NAPI listener (prebuilt .so in entry/libs/<abi>/)"
+}

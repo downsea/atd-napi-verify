@@ -1,0 +1,13 @@
+{
+  "app": {
+    // Reuses the dev.qiaonan.ohpilot provisioning profile (~/.config/oh/profiles)
+    // for on-device verification. Give this demo its own bundleName + profile
+    // before any public AppGallery release.
+    "bundleName": "dev.qiaonan.ohpilot",
+    "vendor": "atd",
+    "versionCode": 1000000,
+    "versionName": "1.0.0",
+    "icon": "$media:layered_image",
+    "label": "$string:app_name"
+  }
+}

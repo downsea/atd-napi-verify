@@ -1,0 +1,17 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "ATD on-device NAPI listener demo — entry module",
+  "main": "",
+  "author": "atd",
+  "license": "Apache-2.0",
+  "dependencies": {
+    // Prebuilt NAPI module type declarations; the .so itself is bundled from
+    // entry/libs/<abi>/libatd_server_napi.so.
+    "libatd_server_napi.so": "file:./src/main/cpp/types/libatd_server_napi"
+  },
+  "devDependencies": {
+    "@ohos/hypium": "1.0.21"
+  },
+  "modelVersion": "5.0.0"
+}
