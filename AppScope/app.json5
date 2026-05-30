@@ -1,9 +1,8 @@
 {
   "app": {
-    // Dedicated identity for this demo. Provision its debug cert + profile with
+    // This demo's own identity. Provision its debug cert + profile with:
+    //   oh huawei login            # once
     //   oh huawei provision --package dev.qiaonan.atddemo
-    // (needs `oh huawei login` first). Early on-device verification was done
-    // under the dev.qiaonan.ohpilot profile; this is the demo's own bundle.
     "bundleName": "dev.qiaonan.atddemo",
     "vendor": "atd",
     "versionCode": 1000000,
